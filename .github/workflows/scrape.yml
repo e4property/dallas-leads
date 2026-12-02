@@ -1,8 +1,7 @@
 name: Scrape and Deploy
 on:
-  schedule:
-    - cron: '0 15 * * *'
-    - cron: '0 20 * * *'
+  # 2026-12-02: moved to the self-hosted runner on Xavi's PC (see runs-on below). Scheduled cron removed on purpose: a scheduled job
+  # would just sit queued while the runner is offline. The 8:40 AM morning report starts the runner and dispatches this workflow.
   workflow_dispatch:
 
 permissions:
@@ -17,10 +16,15 @@ concurrency:
 
 jobs:
   scrape-and-deploy:
-    runs-on: ubuntu-24.04
+    # 2026-12-02: dallas.tx.publicsearch.us timed out on every GitHub-hosted runner (page 1 never loaded, 0 notices found, so the
+    # 6 existing leads stayed blank with no address or owner). Same fix as travis-leads: run from this PC's own network.
+    runs-on: [self-hosted, Windows, local]
     environment:
       name: github-pages
     timeout-minutes: 150
+    defaults:
+      run:
+        shell: bash
 
     steps:
       - name: Checkout repository
@@ -29,27 +33,17 @@ jobs:
           fetch-depth: 0
           token: "${{ secrets.GITHUB_TOKEN }}"
 
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v4
-        with:
-          python-version: '3.11'
-
-      - name: Install Tesseract OCR
-        run: |
-          if timeout 120 sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=10 install -y tesseract-ocr; then exit 0; fi
-          echo "apt unreachable, installing bundled packages"
-          sudo dpkg -i vendor-debs/*.deb
-          tesseract --version | head -1
-
       - name: Install dependencies
-        run: pip install requests selenium pytesseract pillow homeharvest pandas
+        run: pip install requests selenium webdriver-manager pytesseract pillow homeharvest pandas
 
       - name: Run scraper
         id: scrape
         env:
           DALLAS_CLERK_EMAIL: "${{ secrets.DALLAS_CLERK_EMAIL }}"
           DALLAS_CLERK_PASSWORD: "${{ secrets.DALLAS_CLERK_PASSWORD }}"
-        run: python scraper/fetch.py
+        run: |
+          export PATH="$PATH:/c/Program Files/Tesseract-OCR"
+          python scraper/fetch.py
 
       - name: Purge past-auction leads
         run: python scraper/purge_past_auctions.py
