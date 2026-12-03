@@ -879,6 +879,68 @@ def parse_list_address(raw):
     return "", city, zip_code
 
 
+# -- 2026-12-02: owner / mailing address from the City of Dallas tax-account layer ----
+# The clerk notices rarely carry the owner. The City of Dallas GIS "Tax Account Points"
+# layer (built from certified DCAD data) has owner name and mailing address by site
+# address, but only for the City of Dallas plus a one-mile buffer -- suburbs
+# (Irving, Garland, Mesquite...) will simply not match. No appraised value there.
+DALLAS_TAX_URL = "https://gis.dallascityhall.com/arcgis/rest/services/Crm_public/CrmLayers/MapServer/0/query"
+OWNER_LOOKUP_LIMIT = 150
+_STREET_SUFFIX = {"ST", "STREET", "DR", "DRIVE", "RD", "ROAD", "AVE", "AVENUE", "LN", "LANE", "CT", "COURT",
+                  "BLVD", "BOULEVARD", "WAY", "CIR", "CIRCLE", "TRL", "TRAIL", "PL", "PLACE", "PKWY", "PARKWAY",
+                  "LOOP", "RUN", "PASS", "XING", "CROSSING", "COVE", "TER", "TERRACE", "HWY", "HIGHWAY",
+                  "N", "S", "E", "W", "NE", "NW", "SE", "SW"}
+
+
+def enrich_owner_from_city_gis(records):
+    import urllib.parse
+    done = hits = 0
+    for r in records:
+        if done >= OWNER_LOOKUP_LIMIT:
+            break
+        if r.get("owner") or not r.get("address") or r.get("prop_id"):
+            continue
+        if (r.get("city") or "").upper() not in ("DALLAS", ""):
+            continue
+        m = re.match(r"(\d+)\s+([^,#]+)", r["address"])
+        if not m:
+            continue
+        num = m.group(1)
+        toks = [t for t in re.sub(r"[^A-Za-z0-9 ]", " ", m.group(2).upper()).split() if t not in _STREET_SUFFIX]
+        if not toks:
+            continue
+        main = max(toks, key=len)
+        where = f"SiteAddrNum='{num}' AND SiteStreetname LIKE '%{main}%'"
+        done += 1
+        try:
+            qs = urllib.parse.urlencode({"where": where, "returnGeometry": "false", "f": "json",
+                                         "outFields": "AccountID,SiteAddrNum,SiteStreetname,Owner1,Owner2,OwnAddr1,OwnAddr2,OwnerCity,OwnerState,OwnerZip,PropClass,UnitID"})
+            req = urllib.request.Request(DALLAS_TAX_URL + "?" + qs, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                feats = [f["attributes"] for f in json.loads(resp.read().decode()).get("features", [])]
+        except Exception as e:
+            log.info(f"  owner lookup error [{r.get('doc_number')}]: {type(e).__name__}")
+            continue
+        owners = {(f.get("Owner1") or "").strip() for f in feats if (f.get("Owner1") or "").strip()}
+        if len(owners) != 1:
+            continue
+        f = feats[0]
+        r["owner"] = f["Owner1"].strip().title()
+        r["prop_id"] = f.get("AccountID", "")
+        mail = ", ".join(x for x in [(f.get("OwnAddr1") or "").strip(), (f.get("OwnAddr2") or "").strip()] if x)
+        zip5 = (f.get("OwnerZip") or "")[:5]
+        r["mail_addr"] = f"{mail}, {(f.get('OwnerCity') or '').title()}, TX {zip5}".strip(", ")
+        site = f"{num} ".upper()
+        r["absentee"] = bool(mail) and not mail.upper().startswith(site)
+        r["flags"] = [x for x in (r.get("flags") or []) if x != "NO OWNER - OCR MISS"] + ["OWNER FROM CITY GIS"]
+        if "UNIT" in (f.get("PropClass") or "").upper() or (f.get("UnitID") or "").strip():
+            r["flags"].append("UNIT/CONDO")
+        hits += 1
+        time.sleep(0.4)
+    log.info(f"Owner lookup (City of Dallas GIS): {hits} owners found out of {done} lookups")
+    return records
+
+
 def parse_city_zip(address_or_city):
     m = re.search(r"([A-Za-z .]+),?\s*TX\.?\s*(\d{5})", address_or_city, re.IGNORECASE)
     if m:
@@ -1218,6 +1280,11 @@ def main():
     new_records = [updated.get(r["doc_number"], r) for r in new_records] + \
                   [v for k, v in updated.items() if k not in new_doc_numbers]
     all_records = kept_prev + new_records
+
+    try:
+        all_records = enrich_owner_from_city_gis(all_records)
+    except Exception as e:
+        log.warning(f"Owner lookup error: {e}")
 
     try:
         all_records = fetch_on_market_status(all_records)
