@@ -88,9 +88,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Harrison Earnestine",
     "address": "5307 STRATTON DR, DALLAS, TX 75241",
-    "mail_addr": "",
+    "mail_addr": "5307 STRATTON DR, Dallas, TX 75241",
     "city": "DALLAS",
     "zip": "75241",
     "absentee": false,
@@ -104,14 +104,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000484366000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -416,9 +417,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Maxey Vickie R",
     "address": "7445 HUNTERS RUN CT, DALLAS, TX 75232",
-    "mail_addr": "",
+    "mail_addr": "7445 HUNTERS RUN CT, Dallas, TX 75232",
     "city": "DALLAS",
     "zip": "75232",
     "absentee": false,
@@ -432,14 +433,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "0075700A000090000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -498,9 +500,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Burns Crissy A",
     "address": "15906 COOLWOOD DRIVE #1048, DALLAS, TX 75248",
-    "mail_addr": "",
+    "mail_addr": "15906 COOLWOOD DR UNIT 1048, Dallas, TX 75248",
     "city": "DALLAS",
     "zip": "75248",
     "absentee": false,
@@ -514,14 +516,16 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS",
+      "UNIT/CONDO"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000799888590000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -580,9 +584,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Malik Salman J",
     "address": "10201 SUNRIDGE TRL, DALLAS, TX 75243",
-    "mail_addr": "",
+    "mail_addr": "10201 SUNRIDGE TRL, Dallas, TX 75243",
     "city": "DALLAS",
     "zip": "75243",
     "absentee": false,
@@ -596,14 +600,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000820492560000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -703,9 +708,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Four Hands Enterprise Inc",
     "address": "1808 WARREN AVE, DALLAS, TX 75215",
-    "mail_addr": "",
+    "mail_addr": "1808 WARREN AVE, Dallas, TX 75215",
     "city": "DALLAS",
     "zip": "75215",
     "absentee": false,
@@ -719,14 +724,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000143095000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -744,12 +750,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Team Mvp Silent Partner Llc",
     "address": "727 HOKE SMITH DRIVE, DALLAS, TX 75224",
-    "mail_addr": "",
+    "mail_addr": "4347 S HAMPTON RD STE 153, Dallas, TX 75232",
     "city": "DALLAS",
     "zip": "75224",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003445",
@@ -760,14 +766,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000471235000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -826,9 +833,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Do Andrew",
     "address": "2411 WYCLIFF AVE, DALLAS, TX 75219",
-    "mail_addr": "",
+    "mail_addr": "2411 WYCLIFF AVE, Dallas, TX 75219",
     "city": "DALLAS",
     "zip": "75219",
     "absentee": false,
@@ -842,14 +849,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000208930000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -1113,9 +1121,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Gonzalez Ryan Tanner",
     "address": "7908 SILVERDALE DRIVE, DALLAS, TX 75232",
-    "mail_addr": "",
+    "mail_addr": "7908 SILVERDALE DR, Dallas, TX 75232",
     "city": "DALLAS",
     "zip": "75232",
     "absentee": false,
@@ -1129,14 +1137,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000746368000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -1236,9 +1245,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Gamez Rosalio",
     "address": "5306 PARRY AVENUE, DALLAS, TX 75233",
-    "mail_addr": "",
+    "mail_addr": "5306 PARRY AVE, Dallas, TX 75223",
     "city": "DALLAS",
     "zip": "75233",
     "absentee": false,
@@ -1252,14 +1261,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000162865000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -1361,9 +1371,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Padilla Axel Isaac",
     "address": "216 LONGBRANCH LANE, DALLAS, TX 75217",
-    "mail_addr": "",
+    "mail_addr": "216 LONGBRANCH LN, Dallas, TX 75217",
     "city": "DALLAS",
     "zip": "75217",
     "absentee": false,
@@ -1377,14 +1387,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000557152000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -1527,12 +1538,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Doty Beth &",
     "address": "9684 ATHERTON DR, DALLAS, TX 75243",
-    "mail_addr": "",
+    "mail_addr": "HARRIS TYCE, 9684 ATHERTON DR, Dallas, TX 75243",
     "city": "DALLAS",
     "zip": "75243",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003387",
@@ -1543,14 +1554,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000794184100000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -1725,7 +1737,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:22Z"
   },
   {
     "type": "NOF",
@@ -1765,18 +1778,19 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:24Z"
   },
   {
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Zion Capital Management Llc",
     "address": "2507 BIRMINGHAM AVENUE, DALLAS, TX 75215",
-    "mail_addr": "",
+    "mail_addr": "4305 ZION LN, Mckinney, TX 75070",
     "city": "DALLAS",
     "zip": "75215",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003409",
@@ -1787,14 +1801,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00130700310220000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -1805,7 +1820,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:27Z"
   },
   {
     "type": "NOF",
@@ -1845,7 +1861,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:29Z"
   },
   {
     "type": "NOF",
@@ -1885,7 +1902,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:39Z"
   },
   {
     "type": "NOF",
@@ -1925,7 +1943,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:43Z"
   },
   {
     "type": "NOF",
@@ -1965,15 +1984,16 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:46Z"
   },
   {
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Blackmon Shinyere",
     "address": "12850 KYLA JEAN CT, DALLAS, TX 75253",
-    "mail_addr": "",
+    "mail_addr": "12850 KYLA JEAN CT, Dallas, TX 75253",
     "city": "DALLAS",
     "zip": "75253",
     "absentee": false,
@@ -1987,14 +2007,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "008831000A0040000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -2005,7 +2026,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:49Z"
   },
   {
     "type": "NOF",
@@ -2045,7 +2067,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:51Z"
   },
   {
     "type": "NOF",
@@ -2085,7 +2108,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:54Z"
   },
   {
     "type": "NOF",
@@ -2125,7 +2149,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:27:57Z"
   },
   {
     "type": "NOF",
@@ -2165,7 +2190,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:02Z"
   },
   {
     "type": "NOF",
@@ -2205,7 +2231,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:05Z"
   },
   {
     "type": "NOF",
@@ -2245,7 +2272,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:07Z"
   },
   {
     "type": "NOF",
@@ -2285,15 +2313,16 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:11Z"
   },
   {
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Boykin John C Est Of",
     "address": "2420 EL CERRITO DR, DALLAS, TX 75228",
-    "mail_addr": "",
+    "mail_addr": "2420 EL CERRITO DR, Dallas, TX 75228",
     "city": "DALLAS",
     "zip": "75228",
     "absentee": false,
@@ -2307,14 +2336,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000665206000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -2325,7 +2355,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:14Z"
   },
   {
     "type": "NOF",
@@ -2365,7 +2396,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:17Z"
   },
   {
     "type": "NOF",
@@ -2405,7 +2437,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:20Z"
   },
   {
     "type": "NOF",
@@ -2445,7 +2478,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:30Z"
   },
   {
     "type": "NOF",
@@ -2485,7 +2519,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-03T04:28:34Z"
   },
   {
     "type": "NOF",
@@ -3091,9 +3126,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Robinson Eva L",
     "address": "2465 MATLAND DRIVE, DALLAS, TX 75237",
-    "mail_addr": "",
+    "mail_addr": "2465 MATLAND DR, Dallas, TX 75237",
     "city": "DALLAS",
     "zip": "75237",
     "absentee": false,
@@ -3107,14 +3142,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000498430000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -3171,9 +3207,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Dixon Stephen A",
     "address": "6861 CLARKRIDGE DRIVE, DALLAS, TX 75236",
-    "mail_addr": "",
+    "mail_addr": "6861 CLARKRIDGE DR, Dallas, TX 75236",
     "city": "DALLAS",
     "zip": "75236",
     "absentee": false,
@@ -3187,14 +3223,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00859800020510000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -3371,9 +3408,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Compton Latashsa",
     "address": "5635 PHILIP AVE, DALLAS, TX 75223",
-    "mail_addr": "",
+    "mail_addr": "5635 PHILIP AVE, Dallas, TX 75223",
     "city": "DALLAS",
     "zip": "75223",
     "absentee": false,
@@ -3387,14 +3424,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000163633000100",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -3411,9 +3449,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Royal Minnie L",
     "address": "445 BISSONET AVENUE, DALLAS, TX 75217",
-    "mail_addr": "",
+    "mail_addr": "445 BISSONET AVE, Dallas, TX 75217",
     "city": "DALLAS",
     "zip": "75217",
     "absentee": false,
@@ -3427,14 +3465,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000555157000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -3491,12 +3530,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Poku Yaw",
     "address": "3026 WEATHER VANE LN, DALLAS, TX 75228",
-    "mail_addr": "",
+    "mail_addr": "1917 SEMINOLE TRL, Mesquite, TX 75149",
     "city": "DALLAS",
     "zip": "75228",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003360",
@@ -3507,14 +3546,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000820142380000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -3771,9 +3811,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Boelter Donald Anthony",
     "address": "6730 GRADY NIBLO ROAD, DALLAS, TX 75236",
-    "mail_addr": "",
+    "mail_addr": "6730 GRADY NIBLO RD, Dallas, TX 75236",
     "city": "DALLAS",
     "zip": "75236",
     "absentee": false,
@@ -3787,14 +3827,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "008712000F0020000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -3811,12 +3852,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Banks  Willie J Est Of &",
     "address": "905 GOLDEN TROPHY DRIVE, DALLAS, TX 75232",
-    "mail_addr": "",
+    "mail_addr": "ET AL, 905 GOLDEN TROPHY DR, Dallas, TX 75232",
     "city": "DALLAS",
     "zip": "75232",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003376",
@@ -3827,14 +3868,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000615787000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -3931,9 +3973,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Larney Brian D",
     "address": "3530 KIESTCREST DR, DALLAS, TX 75233",
-    "mail_addr": "",
+    "mail_addr": "3530 KIESTCREST DR, Dallas, TX 75233",
     "city": "DALLAS",
     "zip": "75233",
     "absentee": false,
@@ -3947,14 +3989,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000656458000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -4131,9 +4174,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Moran Erica",
     "address": "3904 ATLANTA ST, DALLAS, TX 75215",
-    "mail_addr": "",
+    "mail_addr": "3904 ATLANTA ST, Dallas, TX 75215",
     "city": "DALLAS",
     "zip": "75215",
     "absentee": false,
@@ -4147,14 +4190,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000172219000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -4211,9 +4255,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Leadon Jean W",
     "address": "5606 MARBLEHEAD DR, DALLAS, TX 75232",
-    "mail_addr": "",
+    "mail_addr": "5606 MARBLEHEAD DR, Dallas, TX 75232",
     "city": "DALLAS",
     "zip": "75232",
     "absentee": false,
@@ -4227,14 +4271,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000652717280000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -4331,12 +4376,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Giddens Kemala",
     "address": "1907 DRYDEN DR, DALLAS, TX 75211",
-    "mail_addr": "",
+    "mail_addr": "2668 BRUTON SPRINGS DR, Dallas, TX 75227",
     "city": "DALLAS",
     "zip": "75211",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003335",
@@ -4347,14 +4392,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000365590000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -4411,12 +4457,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Carroll Runnie",
     "address": "4914 JADE DR, DALLAS, TX 75232",
-    "mail_addr": "",
+    "mail_addr": "940 GREEN COVE LN, Dallas, TX 75232",
     "city": "DALLAS",
     "zip": "75232",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003268",
@@ -4427,14 +4473,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000499300000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -4691,9 +4738,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Jones Eddie",
     "address": "2102 OAK VALLEY LN, DALLAS, TX 75232",
-    "mail_addr": "",
+    "mail_addr": "2102 OAK VALLEY LN, Dallas, TX 75232",
     "city": "DALLAS",
     "zip": "75232",
     "absentee": false,
@@ -4707,14 +4754,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000652657000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -4731,9 +4779,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Barefield Antonia Wayne",
     "address": "1324 MISTY GLEN LN, DALLAS, TX 75232",
-    "mail_addr": "",
+    "mail_addr": "1324 MISTY GLEN LN, Dallas, TX 75232",
     "city": "DALLAS",
     "zip": "75232",
     "absentee": false,
@@ -4747,14 +4795,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000500341000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -5131,9 +5180,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Cabral Gilberto & Amy Nino",
     "address": "2715 CARPENTER AVE, DALLAS, TX 75215",
-    "mail_addr": "",
+    "mail_addr": "2715 CARPENTER AVE, Dallas, TX 75215",
     "city": "DALLAS",
     "zip": "75215",
     "absentee": false,
@@ -5147,14 +5196,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000173686000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -5691,9 +5741,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Darden Shenequa",
     "address": "2736 BRIGHAM LN, DALLAS, TX 75215",
-    "mail_addr": "",
+    "mail_addr": "2736 BRIGHAM LN, Dallas, TX 75215",
     "city": "DALLAS",
     "zip": "75215",
     "absentee": false,
@@ -5707,14 +5757,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000220393000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -5771,9 +5822,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Williams Shontrice Mashay",
     "address": "3465 PACESETTER DRIVE, DALLAS, TX 75241",
-    "mail_addr": "",
+    "mail_addr": "3465 PACESETTER DR, Dallas, TX 75241",
     "city": "DALLAS",
     "zip": "75241",
     "absentee": false,
@@ -5787,14 +5838,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000801850700000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6011,12 +6063,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Robinson Johnny",
     "address": "9157 DONNYBROOK LANE, DALLAS, TX 75217",
-    "mail_addr": "",
+    "mail_addr": "270 WATER MEADOW CT, Waxahachie, TX 75165",
     "city": "DALLAS",
     "zip": "75217",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003100",
@@ -6027,14 +6079,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000563362000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6131,9 +6184,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Coffee Traquel",
     "address": "4047 MEHALIA DRIVE, DALLAS, TX 75241",
-    "mail_addr": "",
+    "mail_addr": "4047 MEHALIA DR, Dallas, TX 75241",
     "city": "DALLAS",
     "zip": "75241",
     "absentee": false,
@@ -6147,14 +6200,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000638458000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6211,9 +6265,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Villa Sandra",
     "address": "14327 BRIDGEVIEW LANE, DALLAS, TX 75253",
-    "mail_addr": "",
+    "mail_addr": "14327 BRIDGEVIEW LN, Dallas, TX 75253",
     "city": "DALLAS",
     "zip": "75253",
     "absentee": false,
@@ -6227,14 +6281,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "008813000D0480000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6371,9 +6426,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Onyia Chidinma",
     "address": "2244 ASPEN DRIVE, DALLAS, TX 75227",
-    "mail_addr": "",
+    "mail_addr": "2244 ASPEN DR, Dallas, TX 75227",
     "city": "DALLAS",
     "zip": "75227",
     "absentee": false,
@@ -6387,14 +6442,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "0067350I000380000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6411,12 +6467,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Vasquez Adal Daniel &",
     "address": "2942 RAMSEY AVE, DALLAS, TX 75216",
-    "mail_addr": "",
+    "mail_addr": "LOPEZ ANDREA DENNIS, 2942 RAMSEY AVE, Dallas, TX 75216",
     "city": "DALLAS",
     "zip": "75216",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600003003",
@@ -6427,14 +6483,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000304600000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6451,9 +6508,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "English Tamika R",
     "address": "8130 CLEAR SPRINGS ROAD, DALLAS, TX 75240",
-    "mail_addr": "",
+    "mail_addr": "8130 CLEAR SPRINGS RD, Dallas, TX 75240",
     "city": "DALLAS",
     "zip": "75240",
     "absentee": false,
@@ -6467,14 +6524,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000768511000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6731,12 +6789,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Boyd Manuel &",
     "address": "4141 LAVA FOREST DRIVE, DALLAS, TX 75241",
-    "mail_addr": "",
+    "mail_addr": "CALHOUN KHRISTON, 4141 LAVA FOREST DR, Dallas, TX 75241",
     "city": "DALLAS",
     "zip": "75241",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600002997",
@@ -6747,14 +6805,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00826000050160000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6771,12 +6830,12 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Gutierrez Jesser Ivan Perez &",
     "address": "9919 CASTLE BAY DRIVE, DALLAS, TX 75227",
-    "mail_addr": "",
+    "mail_addr": "PEREZ ADA M, 9919 CASTLE BAY DR, Dallas, TX 75227",
     "city": "DALLAS",
     "zip": "75227",
-    "absentee": false,
+    "absentee": true,
     "duplicate": false,
     "is_new": false,
     "doc_number": "202600002988",
@@ -6787,14 +6846,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000630716230000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6851,9 +6911,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Laborico Carlos",
     "address": "2219 MICHIGAN AVE, DALLAS, TX 75216",
-    "mail_addr": "",
+    "mail_addr": "2219 MICHIGAN AVE, Dallas, TX 75216",
     "city": "DALLAS",
     "zip": "75216",
     "absentee": false,
@@ -6867,14 +6927,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000282529000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6931,9 +6992,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Apolinar Nayelli",
     "address": "394 BEAUTYCREST CT, DALLAS, TX 75217",
-    "mail_addr": "",
+    "mail_addr": "394 BEAUTYCREST CT, Dallas, TX 75217",
     "city": "DALLAS",
     "zip": "75217",
     "absentee": false,
@@ -6947,14 +7008,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000774304000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -6971,9 +7033,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Barron Edmund",
     "address": "2002 BERKLEY AVE, DALLAS, TX 75224",
-    "mail_addr": "",
+    "mail_addr": "2002 BERKLEY AVE, Dallas, TX 75224",
     "city": "DALLAS",
     "zip": "75224",
     "absentee": false,
@@ -6987,14 +7049,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "00000337909000000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -7051,9 +7114,9 @@
     "type": "NOF",
     "source": "dallas_publicsearch",
     "county": "dallas",
-    "owner": "",
+    "owner": "Godinez Simon",
     "address": "3515 PATIENCE BLVD, DALLAS, TX 75236",
-    "mail_addr": "",
+    "mail_addr": "3515 PATIENCE BLVD, Dallas, TX 75236",
     "city": "DALLAS",
     "zip": "75236",
     "absentee": false,
@@ -7067,14 +7130,15 @@
     "run_ts": "2026-12-03T04:13:26Z",
     "flags": [
       "HAS SALE DATE",
-      "ADDRESS FROM LIST"
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
     ],
     "lender": "",
     "loan_amount": "",
     "loan_date": "",
     "trustee": "",
     "tenure_years": null,
-    "prop_id": "",
+    "prop_id": "008710000T0030000",
     "deed_date": "",
     "appraised_value": "",
     "annual_taxes": "",
@@ -7253,7 +7317,7 @@
     "source": "dallas_publicsearch",
     "county": "dallas",
     "owner": "",
-    "address": "",
+    "address": "DALLAS TEXAS",
     "mail_addr": "",
     "city": "DALLAS",
     "zip": "",
@@ -7265,10 +7329,11 @@
     "date_recorded": "12/1/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
-      "NO ADDRESS YET"
+      "NO OWNER - OCR MISS",
+      "DETAIL FETCHED"
     ],
     "lender": "",
     "loan_amount": "",
@@ -7286,7 +7351,7 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 8
+    "score": 9
   },
   {
     "type": "NOF",
@@ -7305,7 +7370,7 @@
     "date_recorded": "12/1/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7345,7 +7410,7 @@
     "date_recorded": "11/30/2026",
     "sale_date": "03/02/2027",
     "days_until_sale": 90,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7385,7 +7450,7 @@
     "date_recorded": "11/30/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7425,7 +7490,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7465,7 +7530,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7505,7 +7570,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7545,7 +7610,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7585,7 +7650,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7625,7 +7690,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7665,7 +7730,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7705,7 +7770,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7745,7 +7810,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7785,7 +7850,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7825,7 +7890,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7865,7 +7930,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7905,7 +7970,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7945,7 +8010,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -7985,7 +8050,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8025,7 +8090,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8065,7 +8130,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8105,7 +8170,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8145,7 +8210,7 @@
     "date_recorded": "11/20/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8185,7 +8250,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8225,7 +8290,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8265,7 +8330,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8305,7 +8370,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8345,7 +8410,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8385,7 +8450,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8425,7 +8490,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8465,7 +8530,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8505,7 +8570,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8545,7 +8610,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8585,7 +8650,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8625,7 +8690,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8665,7 +8730,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8705,7 +8770,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8745,7 +8810,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8785,7 +8850,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8825,7 +8890,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8865,7 +8930,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8905,7 +8970,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8945,7 +9010,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -8985,7 +9050,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9025,7 +9090,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "03/02/2027",
     "days_until_sale": 90,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9065,7 +9130,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9105,7 +9170,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9145,7 +9210,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9185,7 +9250,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9225,7 +9290,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9265,7 +9330,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9305,7 +9370,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9345,7 +9410,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9385,7 +9450,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9425,7 +9490,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9465,7 +9530,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9505,7 +9570,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9545,7 +9610,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9585,7 +9650,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9625,7 +9690,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9665,7 +9730,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9705,7 +9770,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9745,7 +9810,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9785,7 +9850,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9825,7 +9890,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9865,7 +9930,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9905,7 +9970,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9945,7 +10010,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9985,7 +10050,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10025,7 +10090,7 @@
     "date_recorded": "11/6/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10065,7 +10130,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10105,7 +10170,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10145,7 +10210,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10185,7 +10250,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10225,7 +10290,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10265,7 +10330,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10305,7 +10370,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10345,7 +10410,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10385,7 +10450,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10425,7 +10490,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10465,7 +10530,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10505,7 +10570,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10545,7 +10610,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10585,7 +10650,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10625,7 +10690,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10665,7 +10730,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10705,7 +10770,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10745,7 +10810,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10785,7 +10850,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10825,7 +10890,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10865,7 +10930,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10905,7 +10970,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10945,7 +11010,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10985,7 +11050,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11025,7 +11090,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11065,7 +11130,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11105,7 +11170,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11145,7 +11210,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11185,7 +11250,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11225,7 +11290,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11265,7 +11330,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11305,7 +11370,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11345,7 +11410,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11385,7 +11450,7 @@
     "date_recorded": "10/15/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11425,7 +11490,7 @@
     "date_recorded": "10/13/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11465,7 +11530,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11505,7 +11570,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11545,7 +11610,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11585,7 +11650,7 @@
     "date_recorded": "10/8/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11625,7 +11690,7 @@
     "date_recorded": "10/8/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11665,7 +11730,7 @@
     "date_recorded": "9/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 62,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11705,7 +11770,7 @@
     "date_recorded": "7/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11745,7 +11810,7 @@
     "date_recorded": "7/28/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11785,7 +11850,7 @@
     "date_recorded": "7/23/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 34,
-    "run_ts": "2026-12-03T04:17:37Z",
+    "run_ts": "2026-12-03T04:23:41Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
