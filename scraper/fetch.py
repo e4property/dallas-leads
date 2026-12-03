@@ -264,7 +264,13 @@ def load_known_docs():
     if RECORDS_PATH.exists():
         try:
             prev = json.loads(RECORDS_PATH.read_text(encoding="utf-8"))
-            known_good = {r["doc_number"] for r in prev if r.get("doc_number") and r.get("address") and r.get("owner")}
+            # 2026-12-02: "done" now means a real address was captured (flag-based --
+            # a no-address record stores the city in `address` as a placeholder).
+            # Owner is no longer required: it came from a second, image-download
+            # request per doc, and the site's rate limiter allows very few doc visits.
+            known_good = {r["doc_number"] for r in prev if r.get("doc_number") and r.get("address")
+                          and "NO ADDRESS - OCR MISS" not in (r.get("flags") or [])
+                          and "NO ADDRESS YET" not in (r.get("flags") or [])}
             return known_good, prev
         except Exception as e:
             log.warning(f"Could not load existing records.json: {e}")
@@ -365,10 +371,14 @@ def scrape_search_results(driver):
                     """
                     const row = arguments[0];
                     const out = {};
-                    for (const c of ['col-3','col-4','col-5','col-6','col-8']) {
+                    for (const c of ['col-3','col-4','col-5','col-6','col-7','col-8']) {
                         const el = row.querySelector('td.' + c);
                         out[c] = el ? el.innerText : '';
                     }
+                    // 2026-12-02: the row's checkbox id carries the site's internal
+                    // document id (table-checkbox-<id>) -- the same <id> as /doc/<id>.
+                    const cb = row.querySelector('input[type=checkbox]');
+                    out.doc_id = cb ? (cb.id || '').replace('table-checkbox-', '') : '';
                     return out;
                     """,
                     row,
@@ -377,7 +387,13 @@ def scrape_search_results(driver):
                 recorded_date = (data.get("col-4") or "").strip()
                 sale_date = (data.get("col-5") or "").strip()
                 doc_number = (data.get("col-6") or "").strip()
+                # 2026-12-02: the table's 8th column (td.col-7) is "Property Address" and
+                # already carries the full street address for most notices (e.g.
+                # "1639 ARLINGTON DRIVE, IRVING, TEXAS, 75061"), or just "DALLAS, TEXAS"
+                # when the clerk's index has no street. This scraper used to read a
+                # non-existent col-8 and so saw every address as blank.
                 city = (data.get("col-8") or "").strip()
+                prop_addr = (data.get("col-7") or "").strip()
 
                 if not doc_number or doc_number in seen_docs:
                     continue
@@ -403,6 +419,8 @@ def scrape_search_results(driver):
                     "sale_date": sale_date,
                     "city": city,
                     "offset": offset,
+                    "doc_id": (data.get("doc_id") or "").strip(),
+                    "prop_addr": prop_addr,
                 })
                 page_new += 1
             except Exception as e:
@@ -729,6 +747,138 @@ def ocr_doc(driver, offset, doc_number):
         return "", "", stage
 
 
+
+# -- 2026-12-02: slow, real-Chrome doc-detail fetch ---------------------------
+# Root causes found live tonight: (1) Cloudflare in front of PublicSearch blocks
+# chromedriver-launched Chrome on /doc/ pages (empty body / "Sorry, you have been
+# blocked"), while an ordinary Chrome started by hand and only ATTACHED to via
+# the debugger port gets the full page; (2) the site rate-limits doc-detail
+# requests per IP hard (about 10 in a few minutes tripped a block, and even a
+# normal browser then showed "offline" for a while), so details are fetched
+# slowly -- a few per run, DETAIL_GAP seconds apart; (3) each row's checkbox
+# id is the internal doc id, so /doc/<id> is opened directly, no results-page
+# reload or row click per doc.
+DETAIL_LIMIT = int(os.environ.get("DALLAS_DETAIL_LIMIT", "3"))
+DETAIL_GAP   = int(os.environ.get("DALLAS_DETAIL_GAP", "60"))
+
+_CHROME_PATHS = [
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+]
+
+
+def get_real_chrome():
+    """Start a normal (non-chromedriver) Chrome with a debugging port and attach
+    Selenium to it. Returns (driver, proc, profile_dir) or (None, None, None)."""
+    import shutil, socket, subprocess, tempfile
+    exe = next((p for p in _CHROME_PATHS if os.path.exists(p)), None)
+    if not exe:
+        log.warning("Real Chrome not found -- skipping doc-detail fetch")
+        return None, None, None
+    from selenium import webdriver
+    from selenium.webdriver.chrome.options import Options
+    sock = socket.socket()
+    sock.bind(("127.0.0.1", 0))
+    port = sock.getsockname()[1]
+    sock.close()
+    prof = tempfile.mkdtemp(prefix="dallas_chrome_")
+    proc = subprocess.Popen([exe, f"--remote-debugging-port={port}", f"--user-data-dir={prof}",
+                             "--no-first-run", "--no-default-browser-check",
+                             "--window-position=-2400,0", "--window-size=1300,900", "about:blank"])
+    try:
+        for _ in range(30):
+            try:
+                socket.create_connection(("127.0.0.1", port), timeout=1).close()
+                break
+            except OSError:
+                time.sleep(1)
+        opts = Options()
+        opts.add_experimental_option("debuggerAddress", f"127.0.0.1:{port}")
+        drv = webdriver.Chrome(options=opts)
+        drv.set_page_load_timeout(90)
+        return drv, proc, prof
+    except Exception as e:
+        log.warning(f"Could not attach to real Chrome: {type(e).__name__}: {e}")
+        try:
+            proc.kill()
+        except Exception:
+            pass
+        shutil.rmtree(prof, ignore_errors=True)
+        return None, None, None
+
+
+def close_real_chrome(drv, proc, prof):
+    import shutil
+    try:
+        if drv:
+            drv.quit()
+    except Exception:
+        pass
+    try:
+        if proc:
+            proc.kill()
+    except Exception:
+        pass
+    time.sleep(1)
+    if prof:
+        shutil.rmtree(prof, ignore_errors=True)
+
+
+def fetch_doc_detail(drv, doc_id, doc_number):
+    """Open /doc/<doc_id> and read the SUMMARY panel. Returns
+    (address, owner, status) where status is 'ok', 'blocked' or 'empty'."""
+    from selenium.webdriver.common.by import By
+    try:
+        drv.get(f"{PUBLICSEARCH_BASE}/doc/{doc_id}")
+    except Exception as e:
+        log.info(f"  [{doc_number}] page load error: {type(e).__name__}")
+        return "", "", "empty"
+    text = ""
+    for _ in range(30):
+        try:
+            text = drv.find_element(By.TAG_NAME, "body").text
+        except Exception:
+            text = ""
+        if "you have been blocked" in text.lower() or "Access denied" in text:
+            return "", "", "blocked"
+        if "Document Remarks" in text:
+            break
+        time.sleep(1)
+    else:
+        log.info(f"  [{doc_number}] summary never rendered")
+        return "", "", "empty"
+    m = re.search(r"Document Number:\s*(\d+)", text)
+    if m and m.group(1) != doc_number:
+        log.info(f"  [{doc_number}] page showed doc {m.group(1)} -- ignoring")
+        return "", "", "empty"
+    addr = re.search(r"Property Address\s*\n(.+)", text)
+    parties = re.search(r"Parties\s*\n(.+)", text)
+    address = addr.group(1).strip() if addr else ""
+    owner = ""
+    if parties and "no parties found" not in parties.group(1).lower():
+        owner = parties.group(1).strip()
+    return address, owner, "ok"
+
+
+
+def parse_list_address(raw):
+    """"1639 ARLINGTON DRIVE, IRVING, TEXAS, 75061" -> ("1639 ARLINGTON DRIVE, IRVING, TX 75061", "IRVING", "75061").
+    A city-only value ("DALLAS, TEXAS") returns ("", "DALLAS", "") -- no street known."""
+    parts = [x.strip() for x in (raw or "").split(",") if x.strip()]
+    zip_code = ""
+    if parts and re.fullmatch(r"\d{5}(-\d{4})?", parts[-1]):
+        zip_code = parts.pop()[:5]
+    if parts and parts[-1].upper() in ("TEXAS", "TX"):
+        parts.pop()
+    if not parts:
+        return "", "", zip_code
+    city = parts[-1].upper()
+    street = ", ".join(parts[:-1]).strip()
+    if street and re.match(r"\d", street):
+        return f"{street}, {city}, TX {zip_code}".strip().rstrip(","), city, zip_code
+    return "", city, zip_code
+
+
 def parse_city_zip(address_or_city):
     m = re.search(r"([A-Za-z .]+),?\s*TX\.?\s*(\d{5})", address_or_city, re.IGNORECASE)
     if m:
@@ -975,53 +1125,98 @@ def main():
         log.info(f"Found {len(future_rows)} total future-dated FORECLOSURE notices in window")
 
         new_rows = [r for r in future_rows if r["doc_number"] not in known_good_docs]
-        # 2026-09-21: OCR_LIMIT is a hard rate-limit ceiling, not a runtime
-        # cap (raising it risks the runner's IP getting blocked -- see
-        # OCR_LIMIT's own comment), so with the backlog regularly exceeding
-        # it the only lever is which docs get the 6 slots each run. These
-        # were being sliced in whatever order scrape_search_results()
-        # returned them, with no regard for which sale was soonest. Sort by
-        # sale_date first so the docs closest to auction reliably get their
-        # owner/address filled in before the backlog does.
+        # Sort by sale date so the auctions closest in time get their detail
+        # visits first (visits per run are few -- see DETAIL_LIMIT).
         new_rows.sort(key=lambda r: parse_mdy(r.get("sale_date", "")) or datetime.max)
-        log.info(f"{len(new_rows)} are new-or-retry (not already OCR'd successfully)")
-
-        new_records = []
-        ocr_hits = 0
-        stage_counts = {}
-        for i, row in enumerate(new_rows[:OCR_LIMIT]):
-            log.info(f"[{i + 1}/{min(len(new_rows), OCR_LIMIT)}] OCR doc {row['doc_number']} (sale {row['sale_date']})")
-            address, owner, stage = ocr_doc(driver, row["offset"], row["doc_number"])
-            stage_counts[stage] = stage_counts.get(stage, 0) + 1
-            if address or owner:
-                ocr_hits += 1
-            rec = build_record(row, address, owner, is_new=(row["doc_number"] not in all_prev_doc_numbers))
-            new_records.append(rec)
-            time.sleep(15)  # see OCR_LIMIT's comment -- extra spacing to avoid the rate limiter
-        log.info(f"OCR: {ocr_hits}/{len(new_records)} docs yielded at least an address or owner")
-        log.info(f"OCR stage breakdown (where the pipeline stopped for each doc): {stage_counts}")
+        log.info(f"{len(new_rows)} future notices still need address detail")
     finally:
         driver.quit()
 
-    # Drop any existing record whose sale date has since passed -- belt and
-    # suspenders alongside purge_past_auctions.py, since this scraper's own
-    # job is specifically "future auctions only." Also drop any record this
-    # run just retried (whether or not the retry itself found an address)
-    # so it doesn't sit in records.json twice -- new_records already has
-    # this run's version of it.
-    retried_doc_numbers = {row["doc_number"] for row in new_rows[:OCR_LIMIT]}
+    # 2026-12-02: EVERY future notice becomes a record (doc number, sale date,
+    # city) -- previously only the handful that got a detail visit did, so the
+    # dashboard held 6 blank leads out of ~294. Existing records are kept as-is
+    # (they carry any address/owner/enrichment already found).
+    prev_by_doc = {r.get("doc_number"): r for r in prev_records if r.get("doc_number")}
+
+    def _has_addr(rec):
+        return bool(rec.get("address")) and "NO ADDRESS" not in " ".join(rec.get("flags") or [])
+
+    new_records = []
+    for row in future_rows:
+        prev = prev_by_doc.get(row["doc_number"])
+        if prev is not None and _has_addr(prev):
+            continue                       # already complete -- keep as is
+        addr, city, zip_code = parse_list_address(row.get("prop_addr", ""))
+        rec = build_record(row, addr, "", is_new=(prev is None))
+        if city:
+            rec["city"] = city
+        if zip_code:
+            rec["zip"] = zip_code
+        rec["flags"] = (["NEW"] if prev is None else []) + ["HAS SALE DATE"] + ([] if addr else ["NO ADDRESS YET"]) + (["ADDRESS FROM LIST"] if addr else [])
+        if prev is not None:
+            # carry over anything a previous run or the user attached
+            for k in ("ghl_pushed", "ghl_pushed_at", "ghl_id", "dash_dispo", "dash_notes", "dash_phone", "dash_has_phone", "owner", "prop_id", "appraised_value"):
+                if prev.get(k):
+                    rec[k] = prev[k]
+        new_records.append(rec)
+    from_list = sum(1 for r in new_records if "ADDRESS FROM LIST" in r["flags"])
+    log.info(f"{len(new_records)} notice records built from the search listing ({from_list} with a street address)")
+    # rows that still lack a street address after the listing
+    new_rows = [r for r in new_rows if not parse_list_address(r.get("prop_addr", ""))[0]]
+    log.info(f"{len(new_rows)} notices have no street address in the listing")
+
+    # Slow detail pass through real Chrome (see DETAIL_LIMIT / DETAIL_GAP notes).
+    updated = {}
+    blocked = False
+    targets = [r for r in new_rows if r.get("doc_id")][:DETAIL_LIMIT]
+    if targets:
+        drv, proc, prof = get_real_chrome()
+        try:
+            if drv:
+                for i, row in enumerate(targets):
+                    log.info(f"[{i + 1}/{len(targets)}] detail doc {row['doc_number']} (sale {row['sale_date']})")
+                    address, owner, status = fetch_doc_detail(drv, row["doc_id"], row["doc_number"])
+                    if status != "ok":
+                        log.warning(f"  detail fetch {status} -- stopping detail pass until next run")
+                        blocked = True
+                        break
+                    if address or owner:
+                        rec = build_record(row, address, owner, is_new=(row["doc_number"] not in prev_by_doc))
+                        _c = parse_list_address(row.get("prop_addr", ""))[1]
+                        if _c:
+                            rec["city"] = _c
+                        rec["flags"] = [f for f in rec["flags"] if f != "OCR RETRY"] + ["DETAIL FETCHED"]
+                        rec["flags"] = [f for f in rec["flags"] if f != "NO ADDRESS - OCR MISS"]
+                        if not address:
+                            rec["flags"].append("NO ADDRESS YET")
+                        updated[row["doc_number"]] = rec
+                    if i < len(targets) - 1:
+                        time.sleep(DETAIL_GAP)
+        finally:
+            close_real_chrome(drv, proc, prof)
+    log.info(f"Detail pass: {len(updated)}/{len(targets)} notices got an address or owner"
+             f"{' (stopped early: blocked)' if blocked else ''}")
+
+    # Drop any existing record whose sale date has since passed, replace
+    # records that just got detail, keep the rest untouched.
     kept_prev = []
+    rebuilt_docs = {x["doc_number"] for x in new_records}
     for r in prev_records:
         sd = parse_mdy(r.get("sale_date", ""))
         if sd and sd.date() < TODAY_CT.date():
             continue
-        if r.get("doc_number") in retried_doc_numbers:
+        if r.get("doc_number") in updated or r.get("doc_number") in rebuilt_docs:
             continue
+        if sd:
+            r["days_until_sale"] = (sd.date() - TODAY_CT.date()).days
         kept_prev.append(r)
     dropped = len(prev_records) - len(kept_prev)
     if dropped:
-        log.info(f"Dropped {dropped} existing record(s) whose sale date has passed or was re-OCR'd this run")
+        log.info(f"Dropped {dropped} existing record(s) whose sale date has passed or were refreshed")
 
+    new_doc_numbers = {x["doc_number"] for x in new_records}
+    new_records = [updated.get(r["doc_number"], r) for r in new_records] + \
+                  [v for k, v in updated.items() if k not in new_doc_numbers]
     all_records = kept_prev + new_records
 
     try:
