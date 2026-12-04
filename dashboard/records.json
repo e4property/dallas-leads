@@ -6695,7 +6695,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:48:32Z"
   },
   {
     "type": "NOF",
@@ -6735,7 +6736,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:48:39Z"
   },
   {
     "type": "NOF",
@@ -6775,7 +6777,10 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-04T23:48:42Z"
   },
   {
     "type": "NOF",
@@ -6815,7 +6820,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:48:46Z"
   },
   {
     "type": "NOF",
@@ -6855,7 +6861,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:48:49Z"
   },
   {
     "type": "NOF",
@@ -6895,7 +6902,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:48:54Z"
   },
   {
     "type": "NOF",
@@ -6936,7 +6944,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:48:56Z"
   },
   {
     "type": "NOF",
@@ -6977,7 +6986,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:08Z"
   },
   {
     "type": "NOF",
@@ -7017,7 +7027,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:11Z"
   },
   {
     "type": "NOF",
@@ -7058,7 +7069,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:14Z"
   },
   {
     "type": "NOF",
@@ -7098,7 +7110,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:19Z"
   },
   {
     "type": "NOF",
@@ -7139,7 +7152,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:22Z"
   },
   {
     "type": "NOF",
@@ -7180,7 +7194,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:25Z"
   },
   {
     "type": "NOF",
@@ -7220,7 +7235,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:29Z"
   },
   {
     "type": "NOF",
@@ -7261,7 +7277,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:32Z"
   },
   {
     "type": "NOF",
@@ -7301,7 +7318,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:35Z"
   },
   {
     "type": "NOF",
@@ -7341,7 +7359,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:39Z"
   },
   {
     "type": "NOF",
@@ -7381,7 +7400,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:42Z"
   },
   {
     "type": "NOF",
@@ -7629,7 +7649,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:53Z"
   },
   {
     "type": "NOF",
@@ -7670,7 +7691,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-04T23:49:56Z"
   },
   {
     "type": "NOF",
@@ -9905,6 +9927,131 @@
     "source": "dallas_publicsearch",
     "county": "dallas",
     "owner": "",
+    "address": "DALLAS TEXAS",
+    "mail_addr": "",
+    "city": "DALLAS",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": true,
+    "doc_number": "202600003568",
+    "date_filed": "12/4/2026",
+    "date_recorded": "12/4/2026",
+    "sale_date": "01/05/2027",
+    "days_until_sale": 32,
+    "run_ts": "2026-12-04T23:43:03Z",
+    "flags": [
+      "NEW",
+      "HAS SALE DATE",
+      "NO OWNER - OCR MISS",
+      "DETAIL FETCHED"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 9
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "102 SOUTH ALEXANDER STREET, DUNCANVILLE, TX 75137",
+    "mail_addr": "",
+    "city": "DUNCANVILLE",
+    "zip": "75137",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": true,
+    "doc_number": "202600003566",
+    "date_filed": "12/4/2026",
+    "date_recorded": "12/4/2026",
+    "sale_date": "01/05/2027",
+    "days_until_sale": 32,
+    "run_ts": "2026-12-04T23:43:03Z",
+    "flags": [
+      "NEW",
+      "HAS SALE DATE",
+      "ADDRESS FROM LIST"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 9
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "Fan 1 Re Holdings Llc",
+    "address": "3907 ALSBURY ST, DALLAS, TX 75216",
+    "mail_addr": "5831 PLUM DALE RD, Dallas, TX 75241",
+    "city": "DALLAS",
+    "zip": "75216",
+    "absentee": true,
+    "duplicate": false,
+    "is_new": true,
+    "doc_number": "202600003567",
+    "date_filed": "12/4/2026",
+    "date_recorded": "12/4/2026",
+    "sale_date": "01/05/2027",
+    "days_until_sale": 32,
+    "run_ts": "2026-12-04T23:43:03Z",
+    "flags": [
+      "NEW",
+      "HAS SALE DATE",
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "00000511168000000",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 9
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
     "address": "",
     "mail_addr": "",
     "city": "DALLAS",
@@ -9917,7 +10064,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9957,7 +10104,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -9997,7 +10144,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10037,7 +10184,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10077,7 +10224,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10117,7 +10264,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10157,7 +10304,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10197,7 +10344,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10237,7 +10384,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10277,7 +10424,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10317,7 +10464,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10357,7 +10504,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10397,7 +10544,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10437,7 +10584,7 @@
     "date_recorded": "12/3/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10477,7 +10624,7 @@
     "date_recorded": "11/30/2026",
     "sale_date": "03/02/2027",
     "days_until_sale": 88,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10517,7 +10664,7 @@
     "date_recorded": "11/30/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10557,7 +10704,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10597,7 +10744,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10637,7 +10784,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10677,7 +10824,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10717,7 +10864,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10757,7 +10904,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10797,7 +10944,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10837,7 +10984,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10877,7 +11024,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10917,7 +11064,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10957,7 +11104,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -10997,7 +11144,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11037,7 +11184,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11077,7 +11224,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11117,7 +11264,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11157,7 +11304,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11197,7 +11344,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11237,7 +11384,7 @@
     "date_recorded": "11/20/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11277,7 +11424,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11317,7 +11464,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11357,7 +11504,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11397,7 +11544,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11437,7 +11584,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11477,7 +11624,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11517,7 +11664,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11557,7 +11704,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11597,7 +11744,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11637,7 +11784,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11677,7 +11824,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11717,7 +11864,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11757,7 +11904,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11797,7 +11944,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11837,7 +11984,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11877,7 +12024,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11917,7 +12064,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11957,7 +12104,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11997,7 +12144,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12037,7 +12184,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12077,7 +12224,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12117,7 +12264,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "03/02/2027",
     "days_until_sale": 88,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12157,7 +12304,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12197,7 +12344,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12237,7 +12384,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12277,7 +12424,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12317,7 +12464,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12357,7 +12504,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12397,7 +12544,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12437,7 +12584,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12477,7 +12624,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12517,7 +12664,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12557,7 +12704,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12597,7 +12744,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12637,7 +12784,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12677,7 +12824,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12717,7 +12864,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12757,7 +12904,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12797,7 +12944,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12837,7 +12984,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12877,7 +13024,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12917,7 +13064,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12957,7 +13104,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12997,7 +13144,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13037,7 +13184,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13077,7 +13224,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13117,7 +13264,7 @@
     "date_recorded": "11/6/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13157,7 +13304,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13197,7 +13344,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13237,7 +13384,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13277,7 +13424,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13317,7 +13464,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13357,7 +13504,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13397,7 +13544,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13437,7 +13584,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13477,7 +13624,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13517,7 +13664,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13557,7 +13704,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13597,7 +13744,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13637,7 +13784,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13677,7 +13824,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13717,7 +13864,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13757,7 +13904,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13797,7 +13944,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13837,7 +13984,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13877,7 +14024,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13917,7 +14064,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13957,7 +14104,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13997,7 +14144,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14037,7 +14184,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14077,7 +14224,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14117,7 +14264,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14157,7 +14304,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14197,7 +14344,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14237,7 +14384,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14277,7 +14424,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14317,7 +14464,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14357,7 +14504,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14397,7 +14544,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14437,7 +14584,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14477,7 +14624,7 @@
     "date_recorded": "10/15/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14517,7 +14664,7 @@
     "date_recorded": "10/13/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14557,7 +14704,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14597,7 +14744,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14637,7 +14784,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14677,7 +14824,7 @@
     "date_recorded": "10/8/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14717,7 +14864,7 @@
     "date_recorded": "10/8/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14757,7 +14904,7 @@
     "date_recorded": "9/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 60,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14797,7 +14944,7 @@
     "date_recorded": "7/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14837,7 +14984,7 @@
     "date_recorded": "7/28/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14877,7 +15024,7 @@
     "date_recorded": "7/23/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 32,
-    "run_ts": "2026-12-04T20:29:50Z",
+    "run_ts": "2026-12-04T23:43:03Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
