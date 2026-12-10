@@ -453,7 +453,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:09Z"
+    "on_market_checked_at": "2026-12-10T18:12:07Z"
   },
   {
     "type": "NOF",
@@ -494,7 +494,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:12Z"
+    "on_market_checked_at": "2026-12-10T18:12:11Z"
   },
   {
     "type": "NOF",
@@ -537,7 +537,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:22Z"
+    "on_market_checked_at": "2026-12-10T18:12:23Z"
   },
   {
     "type": "NOF",
@@ -578,7 +578,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:25Z"
+    "on_market_checked_at": "2026-12-10T18:12:27Z"
   },
   {
     "type": "NOF",
@@ -620,7 +620,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:28Z"
+    "on_market_checked_at": "2026-12-10T18:12:30Z"
   },
   {
     "type": "NOF",
@@ -661,7 +661,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:31Z"
+    "on_market_checked_at": "2026-12-10T18:12:33Z"
   },
   {
     "type": "NOF",
@@ -702,7 +702,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:34Z"
+    "on_market_checked_at": "2026-12-10T18:12:37Z"
   },
   {
     "type": "NOF",
@@ -744,7 +744,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:37Z"
+    "on_market_checked_at": "2026-12-10T18:12:40Z"
   },
   {
     "type": "NOF",
@@ -786,7 +786,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:39Z"
+    "on_market_checked_at": "2026-12-10T18:12:44Z"
   },
   {
     "type": "NOF",
@@ -827,7 +827,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-03T04:16:43Z"
+    "on_market_checked_at": "2026-12-10T18:12:48Z"
   },
   {
     "type": "NOF",
@@ -10650,406 +10650,6 @@
     "source": "dallas_publicsearch",
     "county": "dallas",
     "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "ROWLETT",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003551",
-    "date_filed": "12/3/2026",
-    "date_recorded": "12/3/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "DALLAS",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003561",
-    "date_filed": "12/3/2026",
-    "date_recorded": "12/3/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "DALLAS",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003550",
-    "date_filed": "12/3/2026",
-    "date_recorded": "12/3/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "GARLAND",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003562",
-    "date_filed": "12/3/2026",
-    "date_recorded": "12/3/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "DALLAS",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003515",
-    "date_filed": "12/3/2026",
-    "date_recorded": "12/3/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "GRAND PRAIRIE",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003488",
-    "date_filed": "11/30/2026",
-    "date_recorded": "11/30/2026",
-    "sale_date": "03/02/2027",
-    "days_until_sale": 82,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "GLENN HEIGHTS",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003487",
-    "date_filed": "11/30/2026",
-    "date_recorded": "11/30/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "DALLAS",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003455",
-    "date_filed": "11/24/2026",
-    "date_recorded": "11/24/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "MESQUITE",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003465",
-    "date_filed": "11/24/2026",
-    "date_recorded": "11/24/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
-    "address": "",
-    "mail_addr": "",
-    "city": "LANCASTER",
-    "zip": "",
-    "absentee": false,
-    "duplicate": false,
-    "is_new": false,
-    "doc_number": "202600003466",
-    "date_filed": "11/24/2026",
-    "date_recorded": "11/24/2026",
-    "sale_date": "02/02/2027",
-    "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
-    "flags": [
-      "HAS SALE DATE",
-      "NO ADDRESS YET"
-    ],
-    "lender": "",
-    "loan_amount": "",
-    "loan_date": "",
-    "trustee": "",
-    "tenure_years": null,
-    "prop_id": "",
-    "deed_date": "",
-    "appraised_value": "",
-    "annual_taxes": "",
-    "land_value": "",
-    "stacked": false,
-    "ghl_pushed": false,
-    "ghl_pushed_at": "",
-    "ghl_id": "",
-    "dash_has_phone": false,
-    "dash_dispo": "new",
-    "score": 8
-  },
-  {
-    "type": "NOF",
-    "source": "dallas_publicsearch",
-    "county": "dallas",
-    "owner": "",
     "address": "FARMERS BRANCH TEXAS",
     "mail_addr": "",
     "city": "FARMERS BRANCH",
@@ -11091,19 +10691,104 @@
     "source": "dallas_publicsearch",
     "county": "dallas",
     "owner": "",
+    "address": "3100 BLAZING STAR ROAD, MESQUITE, TX 75181",
+    "mail_addr": "",
+    "city": "MESQUITE",
+    "zip": "75181",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": true,
+    "doc_number": "202600003573",
+    "date_filed": "12/9/2026",
+    "date_recorded": "12/9/2026",
+    "sale_date": "01/05/2027",
+    "days_until_sale": 26,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "NEW",
+      "HAS SALE DATE",
+      "ADDRESS FROM LIST"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 9,
+    "on_market_checked_at": "2026-12-10T18:11:50Z"
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "Jax Renovations Llc",
+    "address": "3024 REED LANE, DALLAS, TX 75215",
+    "mail_addr": "4073 HUCKLEBERRY CIR, Dallas, TX 75216",
+    "city": "DALLAS",
+    "zip": "75215",
+    "absentee": true,
+    "duplicate": false,
+    "is_new": true,
+    "doc_number": "202600003572",
+    "date_filed": "12/9/2026",
+    "date_recorded": "12/9/2026",
+    "sale_date": "01/05/2027",
+    "days_until_sale": 26,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "NEW",
+      "HAS SALE DATE",
+      "ADDRESS FROM LIST",
+      "OWNER FROM CITY GIS"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "00000174727000000",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 9,
+    "on_market_checked_at": "2026-12-10T18:12:03Z"
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
     "address": "",
     "mail_addr": "",
-    "city": "DALLAS",
+    "city": "ROWLETT",
     "zip": "",
     "absentee": false,
     "duplicate": false,
     "is_new": false,
-    "doc_number": "202600003469",
-    "date_filed": "11/24/2026",
-    "date_recorded": "11/24/2026",
-    "sale_date": "01/05/2027",
-    "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "doc_number": "202600003551",
+    "date_filed": "12/3/2026",
+    "date_recorded": "12/3/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11133,6 +10818,407 @@
     "owner": "",
     "address": "",
     "mail_addr": "",
+    "city": "DALLAS",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003561",
+    "date_filed": "12/3/2026",
+    "date_recorded": "12/3/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
+    "city": "DALLAS",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003550",
+    "date_filed": "12/3/2026",
+    "date_recorded": "12/3/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
+    "city": "GARLAND",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003562",
+    "date_filed": "12/3/2026",
+    "date_recorded": "12/3/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
+    "city": "DALLAS",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003515",
+    "date_filed": "12/3/2026",
+    "date_recorded": "12/3/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
+    "city": "GRAND PRAIRIE",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003488",
+    "date_filed": "11/30/2026",
+    "date_recorded": "11/30/2026",
+    "sale_date": "03/02/2027",
+    "days_until_sale": 82,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
+    "city": "GLENN HEIGHTS",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003487",
+    "date_filed": "11/30/2026",
+    "date_recorded": "11/30/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
+    "city": "DALLAS",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003455",
+    "date_filed": "11/24/2026",
+    "date_recorded": "11/24/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
+    "city": "MESQUITE",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003465",
+    "date_filed": "11/24/2026",
+    "date_recorded": "11/24/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
+    "city": "LANCASTER",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003466",
+    "date_filed": "11/24/2026",
+    "date_recorded": "11/24/2026",
+    "sale_date": "02/02/2027",
+    "days_until_sale": 54,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO ADDRESS YET"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 8
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "DALLAS TEXAS",
+    "mail_addr": "",
+    "city": "DALLAS",
+    "zip": "",
+    "absentee": false,
+    "duplicate": false,
+    "is_new": false,
+    "doc_number": "202600003469",
+    "date_filed": "11/24/2026",
+    "date_recorded": "11/24/2026",
+    "sale_date": "01/05/2027",
+    "days_until_sale": 26,
+    "run_ts": "2026-12-10T18:07:57Z",
+    "flags": [
+      "HAS SALE DATE",
+      "NO OWNER - OCR MISS",
+      "DETAIL FETCHED"
+    ],
+    "lender": "",
+    "loan_amount": "",
+    "loan_date": "",
+    "trustee": "",
+    "tenure_years": null,
+    "prop_id": "",
+    "deed_date": "",
+    "appraised_value": "",
+    "annual_taxes": "",
+    "land_value": "",
+    "stacked": false,
+    "ghl_pushed": false,
+    "ghl_pushed_at": "",
+    "ghl_id": "",
+    "dash_has_phone": false,
+    "dash_dispo": "new",
+    "score": 9
+  },
+  {
+    "type": "NOF",
+    "source": "dallas_publicsearch",
+    "county": "dallas",
+    "owner": "",
+    "address": "",
+    "mail_addr": "",
     "city": "CEDAR HILL",
     "zip": "",
     "absentee": false,
@@ -11143,7 +11229,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11183,7 +11269,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11223,7 +11309,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11263,7 +11349,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11303,7 +11389,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11343,7 +11429,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11383,7 +11469,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11423,7 +11509,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11463,7 +11549,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11503,7 +11589,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11543,7 +11629,7 @@
     "date_recorded": "11/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11583,7 +11669,7 @@
     "date_recorded": "11/20/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11623,7 +11709,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11663,7 +11749,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11703,7 +11789,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11743,7 +11829,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11783,7 +11869,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11823,7 +11909,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11863,7 +11949,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11903,7 +11989,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11943,7 +12029,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -11983,7 +12069,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12023,7 +12109,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12063,7 +12149,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12103,7 +12189,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12143,7 +12229,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12183,7 +12269,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12223,7 +12309,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12263,7 +12349,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12303,7 +12389,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12343,7 +12429,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12383,7 +12469,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12423,7 +12509,7 @@
     "date_recorded": "11/19/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12463,7 +12549,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "03/02/2027",
     "days_until_sale": 82,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12503,7 +12589,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12543,7 +12629,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12583,7 +12669,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12623,7 +12709,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12663,7 +12749,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12703,7 +12789,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12743,7 +12829,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12783,7 +12869,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12823,7 +12909,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12863,7 +12949,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12903,7 +12989,7 @@
     "date_recorded": "11/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12943,7 +13029,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -12983,7 +13069,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13023,7 +13109,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13063,7 +13149,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13103,7 +13189,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13143,7 +13229,7 @@
     "date_recorded": "11/10/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13183,7 +13269,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13223,7 +13309,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13263,7 +13349,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13303,7 +13389,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13343,7 +13429,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13383,7 +13469,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13423,7 +13509,7 @@
     "date_recorded": "11/9/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13463,7 +13549,7 @@
     "date_recorded": "11/6/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13503,7 +13589,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13543,7 +13629,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13583,7 +13669,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13623,7 +13709,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13663,7 +13749,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13703,7 +13789,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13743,7 +13829,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13783,7 +13869,7 @@
     "date_recorded": "11/5/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13823,7 +13909,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13863,7 +13949,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13903,7 +13989,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13943,7 +14029,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -13983,7 +14069,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14023,7 +14109,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14063,7 +14149,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14103,7 +14189,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14143,7 +14229,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14183,7 +14269,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14223,7 +14309,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14263,7 +14349,7 @@
     "date_recorded": "10/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14303,7 +14389,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14343,7 +14429,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14383,7 +14469,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14423,7 +14509,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14463,7 +14549,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14503,7 +14589,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14543,7 +14629,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14583,7 +14669,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14623,7 +14709,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14663,7 +14749,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14703,7 +14789,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14743,7 +14829,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14783,7 +14869,7 @@
     "date_recorded": "10/22/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14823,7 +14909,7 @@
     "date_recorded": "10/15/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14863,7 +14949,7 @@
     "date_recorded": "10/13/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14903,7 +14989,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14943,7 +15029,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -14983,7 +15069,7 @@
     "date_recorded": "10/12/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -15023,7 +15109,7 @@
     "date_recorded": "10/8/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -15063,7 +15149,7 @@
     "date_recorded": "10/8/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -15103,7 +15189,7 @@
     "date_recorded": "9/24/2026",
     "sale_date": "02/02/2027",
     "days_until_sale": 54,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -15143,7 +15229,7 @@
     "date_recorded": "7/29/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -15183,7 +15269,7 @@
     "date_recorded": "7/28/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
@@ -15223,7 +15309,7 @@
     "date_recorded": "7/23/2026",
     "sale_date": "01/05/2027",
     "days_until_sale": 26,
-    "run_ts": "2026-12-10T14:16:41Z",
+    "run_ts": "2026-12-10T18:07:57Z",
     "flags": [
       "HAS SALE DATE",
       "NO ADDRESS YET"
