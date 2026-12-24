@@ -4584,7 +4584,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:06:53Z"
+    "on_market_checked_at": "2026-12-24T14:48:36Z"
   },
   {
     "type": "NOF",
@@ -4625,7 +4625,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:06:56Z"
+    "on_market_checked_at": "2026-12-24T14:48:39Z"
   },
   {
     "type": "NOF",
@@ -4666,7 +4666,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:06:59Z"
+    "on_market_checked_at": "2026-12-24T14:48:42Z"
   },
   {
     "type": "NOF",
@@ -4707,7 +4707,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:07:03Z"
+    "on_market_checked_at": "2026-12-24T14:48:45Z"
   },
   {
     "type": "NOF",
@@ -4750,7 +4750,7 @@
     "score": 9,
     "on_market": true,
     "on_market_status": "PENDING",
-    "on_market_checked_at": "2026-12-14T18:07:06Z"
+    "on_market_checked_at": "2026-12-24T14:48:48Z"
   },
   {
     "type": "NOF",
@@ -4791,7 +4791,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:07:09Z"
+    "on_market_checked_at": "2026-12-24T14:48:51Z"
   },
   {
     "type": "NOF",
@@ -4833,7 +4833,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:07:12Z"
+    "on_market_checked_at": "2026-12-24T14:48:54Z"
   },
   {
     "type": "NOF",
@@ -4875,7 +4875,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:07:16Z"
+    "on_market_checked_at": "2026-12-24T14:48:57Z"
   },
   {
     "type": "NOF",
@@ -4916,7 +4916,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:07:19Z"
+    "on_market_checked_at": "2026-12-24T14:49:00Z"
   },
   {
     "type": "NOF",
@@ -4957,7 +4957,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-14T18:07:22Z"
+    "on_market_checked_at": "2026-12-24T14:49:03Z"
   },
   {
     "type": "NOF",
@@ -17671,7 +17671,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:46:17Z"
   },
   {
     "type": "NOF",
@@ -17712,7 +17713,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:46:21Z"
   },
   {
     "type": "NOF",
@@ -17754,7 +17756,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:46:24Z"
   },
   {
     "type": "NOF",
@@ -17795,7 +17798,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:46:28Z"
   },
   {
     "type": "NOF",
@@ -17836,7 +17840,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:46:31Z"
   },
   {
     "type": "NOF",
@@ -17877,7 +17882,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:46:35Z"
   },
   {
     "type": "NOF",
@@ -17918,7 +17924,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:46:46Z"
   },
   {
     "type": "NOF",
@@ -17959,7 +17966,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:46:55Z"
   },
   {
     "type": "NOF",
@@ -18000,7 +18008,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:47:06Z"
   },
   {
     "type": "NOF",
@@ -18041,7 +18050,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:47:10Z"
   },
   {
     "type": "NOF",
@@ -18082,7 +18092,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:47:21Z"
   },
   {
     "type": "NOF",
@@ -18123,7 +18134,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:47:32Z"
   },
   {
     "type": "NOF",
@@ -18164,7 +18176,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:47:34Z"
   },
   {
     "type": "NOF",
@@ -18205,7 +18218,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:47:43Z"
   },
   {
     "type": "NOF",
@@ -18246,7 +18260,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:47:46Z"
   },
   {
     "type": "NOF",
@@ -18287,7 +18302,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:47:56Z"
   },
   {
     "type": "NOF",
@@ -18328,7 +18344,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:48:05Z"
   },
   {
     "type": "NOF",
@@ -18369,7 +18386,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:48:16Z"
   },
   {
     "type": "NOF",
@@ -18410,7 +18428,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:48:25Z"
   },
   {
     "type": "NOF",
@@ -18451,7 +18470,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-24T14:48:34Z"
   },
   {
     "type": "NOF",
