@@ -340,7 +340,7 @@ def scrape_search_results(driver):
                 log.info(f"  Next-page click failed/absent: {e} -- treating as end of results")
         if not loaded:
             try:  # say plainly when the clerk site is showing its bot check
-                if "Just a moment" in driver.title:
+                if "Just a moment" in driver.title or "Attention Required" in driver.title:
                     log.warning("  BLOCKED by clerk site (bot check)")
                     print("::warning::Clerk site blocked the scraper; no new filings were read", flush=True)
             except Exception:
