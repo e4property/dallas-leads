@@ -45,8 +45,9 @@ jobs:
           export PATH="$PATH:/c/Program Files/Tesseract-OCR"
           python scraper/fetch.py
 
-      - name: Purge past-auction leads
-        run: python scraper/purge_past_auctions.py
+      # Past sales are removed only when the user asks (_purge_past_leads.py on their PC).
+      - name: Keep user-removed leads out
+        run: python scraper/removed.py
 
       - name: Commit records
         run: |
