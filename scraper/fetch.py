@@ -320,7 +320,7 @@ def scrape_search_results(driver):
                     loaded = True
                     break
                 except Exception:
-                    log.info(f"  Timeout attempt {attempt + 1} -- {'retrying' if attempt == 0 else 'stopping'}")
+                    log.warning(f"  Timeout attempt {attempt + 1} -- {'retrying' if attempt == 0 else 'stopping'}")
                     if attempt == 0:
                         time.sleep(5)
         else:
@@ -350,7 +350,13 @@ def scrape_search_results(driver):
             except Exception as e:
                 log.info(f"  Next-page click failed/absent: {e} -- treating as end of results")
         if not loaded:
-            log.info("  Timeout -- stopping")
+            try:  # say plainly when the clerk site is showing its bot check
+                if "Just a moment" in driver.title:
+                    log.warning("  BLOCKED by clerk site (bot check)")
+                    print("::warning::Clerk site blocked the scraper; no new filings were read", flush=True)
+            except Exception:
+                pass
+            log.warning("  Timeout -- stopping")
             break
 
         rows = driver.find_elements(By.CSS_SELECTOR, "table tbody tr")
