@@ -41,6 +41,7 @@ import urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from removed import drop_removed   # only drops leads the user asked to remove
 
 logging.basicConfig(
     level=logging.INFO,
@@ -1259,14 +1260,12 @@ def main():
     log.info(f"Detail pass: {len(updated)}/{len(targets)} notices got an address or owner"
              f"{' (stopped early: blocked)' if blocked else ''}")
 
-    # Drop any existing record whose sale date has since passed, replace
-    # records that just got detail, keep the rest untouched.
+    # Replace records that just got detail, keep the rest. Past sales stay until
+    # the user asks for a cleanup (_purge_past_leads.py).
     kept_prev = []
     rebuilt_docs = {x["doc_number"] for x in new_records}
     for r in prev_records:
         sd = parse_mdy(r.get("sale_date", ""))
-        if sd and sd.date() < TODAY_CT.date():
-            continue
         if r.get("doc_number") in updated or r.get("doc_number") in rebuilt_docs:
             continue
         if sd:
@@ -1274,12 +1273,12 @@ def main():
         kept_prev.append(r)
     dropped = len(prev_records) - len(kept_prev)
     if dropped:
-        log.info(f"Dropped {dropped} existing record(s) whose sale date has passed or were refreshed")
+        log.info(f"Dropped {dropped} existing record(s) that were refreshed")
 
     new_doc_numbers = {x["doc_number"] for x in new_records}
     new_records = [updated.get(r["doc_number"], r) for r in new_records] + \
                   [v for k, v in updated.items() if k not in new_doc_numbers]
-    all_records = kept_prev + new_records
+    all_records = drop_removed(kept_prev + new_records)
 
     try:
         all_records = enrich_owner_from_city_gis(all_records)
