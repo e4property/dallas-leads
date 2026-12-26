@@ -869,7 +869,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:17Z"
+    "on_market_checked_at": "2026-12-26T04:52:47Z"
   },
   {
     "type": "NOF",
@@ -910,7 +910,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:21Z"
+    "on_market_checked_at": "2026-12-26T04:52:50Z"
   },
   {
     "type": "NOF",
@@ -951,7 +951,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:23Z"
+    "on_market_checked_at": "2026-12-26T04:52:52Z"
   },
   {
     "type": "NOF",
@@ -992,7 +992,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:27Z"
+    "on_market_checked_at": "2026-12-26T04:52:56Z"
   },
   {
     "type": "NOF",
@@ -1033,7 +1033,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:31Z"
+    "on_market_checked_at": "2026-12-26T04:52:59Z"
   },
   {
     "type": "NOF",
@@ -1074,7 +1074,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:35Z"
+    "on_market_checked_at": "2026-12-26T04:53:02Z"
   },
   {
     "type": "NOF",
@@ -1115,7 +1115,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:39Z"
+    "on_market_checked_at": "2026-12-26T04:53:06Z"
   },
   {
     "type": "NOF",
@@ -1157,7 +1157,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:43Z"
+    "on_market_checked_at": "2026-12-26T04:53:09Z"
   },
   {
     "type": "NOF",
@@ -1198,7 +1198,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:47Z"
+    "on_market_checked_at": "2026-12-26T04:53:13Z"
   },
   {
     "type": "NOF",
@@ -1239,7 +1239,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-18T16:00:50Z"
+    "on_market_checked_at": "2026-12-26T04:53:16Z"
   },
   {
     "type": "NOF",
@@ -20325,7 +20325,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:50:36Z"
   },
   {
     "type": "NOF",
@@ -20366,7 +20367,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:50:39Z"
   },
   {
     "type": "NOF",
@@ -20407,7 +20409,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:50:41Z"
   },
   {
     "type": "NOF",
@@ -20448,7 +20451,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:50:45Z"
   },
   {
     "type": "NOF",
@@ -20489,7 +20493,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:50:57Z"
   },
   {
     "type": "NOF",
@@ -20530,7 +20535,10 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "on_market_checked_at": "2026-12-26T04:51:00Z"
   },
   {
     "type": "NOF",
@@ -20571,7 +20579,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:51:05Z"
   },
   {
     "type": "NOF",
@@ -20612,7 +20621,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:51:17Z"
   },
   {
     "type": "NOF",
@@ -20653,7 +20663,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:51:22Z"
   },
   {
     "type": "NOF",
@@ -20694,7 +20705,8 @@
     "ghl_id": "",
     "dash_has_phone": false,
     "dash_dispo": "new",
-    "score": 9
+    "score": 9,
+    "on_market_checked_at": "2026-12-26T04:51:26Z"
   },
   {
     "type": "NOF",
@@ -29216,7 +29228,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T04:51:39Z"
   },
   {
     "type": "APPT",
@@ -29254,7 +29267,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T04:51:43Z"
   },
   {
     "type": "APPT",
@@ -29292,7 +29306,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T04:51:55Z"
   },
   {
     "type": "APPT",
@@ -29330,7 +29345,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "MAPLEWOOD 2A Lot: 9 Block: G"
+    "legal_desc": "MAPLEWOOD 2A Lot: 9 Block: G",
+    "on_market_checked_at": "2026-12-26T04:51:59Z"
   },
   {
     "type": "APPT",
@@ -29368,7 +29384,10 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "BEVERLY HILLS Lot: 26 Block: 2"
+    "legal_desc": "BEVERLY HILLS Lot: 26 Block: 2",
+    "on_market": false,
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-26T04:52:02Z"
   },
   {
     "type": "APPT",
@@ -29407,7 +29426,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "THE WOODS FIFTH Lot: 17 Block: 3"
+    "legal_desc": "THE WOODS FIFTH Lot: 17 Block: 3",
+    "on_market_checked_at": "2026-12-26T04:52:12Z"
   },
   {
     "type": "APPT",
@@ -29446,7 +29466,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "THE DOMINION Lot: 22 Block: B"
+    "legal_desc": "THE DOMINION Lot: 22 Block: B",
+    "on_market_checked_at": "2026-12-26T04:52:16Z"
   },
   {
     "type": "APPT",
@@ -29485,7 +29506,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "HIGHLAND HILLS 6 Lot: 31 Block: 4"
+    "legal_desc": "HIGHLAND HILLS 6 Lot: 31 Block: 4",
+    "on_market_checked_at": "2026-12-26T04:52:27Z"
   },
   {
     "type": "APPT",
@@ -29523,7 +29545,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "HIGH MEADOWS Lot: 23 Block: 4"
+    "legal_desc": "HIGH MEADOWS Lot: 23 Block: 4",
+    "on_market_checked_at": "2026-12-26T04:52:31Z"
   },
   {
     "type": "APPT",
@@ -29561,7 +29584,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T04:52:43Z"
   },
   {
     "type": "APPT",
