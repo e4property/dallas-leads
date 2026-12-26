@@ -4998,7 +4998,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:20:37Z"
+    "on_market_checked_at": "2026-12-26T05:24:25Z"
   },
   {
     "type": "NOF",
@@ -5039,7 +5039,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:20:39Z"
+    "on_market_checked_at": "2026-12-26T05:24:28Z"
   },
   {
     "type": "NOF",
@@ -5080,7 +5080,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:20:42Z"
+    "on_market_checked_at": "2026-12-26T05:24:30Z"
   },
   {
     "type": "NOF",
@@ -5121,7 +5121,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:20:46Z"
+    "on_market_checked_at": "2026-12-26T05:24:34Z"
   },
   {
     "type": "NOF",
@@ -5162,7 +5162,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:20:49Z"
+    "on_market_checked_at": "2026-12-26T05:24:38Z"
   },
   {
     "type": "NOF",
@@ -5205,7 +5205,7 @@
     "score": 9,
     "on_market": true,
     "on_market_status": "PENDING",
-    "on_market_checked_at": "2026-12-15T01:20:53Z"
+    "on_market_checked_at": "2026-12-26T05:24:41Z"
   },
   {
     "type": "NOF",
@@ -5246,7 +5246,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:20:56Z"
+    "on_market_checked_at": "2026-12-26T05:24:44Z"
   },
   {
     "type": "NOF",
@@ -5288,7 +5288,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:21:08Z"
+    "on_market_checked_at": "2026-12-26T05:24:55Z"
   },
   {
     "type": "NOF",
@@ -5329,7 +5329,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:21:18Z"
+    "on_market_checked_at": "2026-12-26T05:25:05Z"
   },
   {
     "type": "NOF",
@@ -5370,7 +5370,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-15T01:21:22Z"
+    "on_market_checked_at": "2026-12-26T05:25:08Z"
   },
   {
     "type": "NOF",
@@ -29623,7 +29623,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:22:51Z"
   },
   {
     "type": "APPT",
@@ -29662,7 +29663,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "POLK TERRACE INSTALLMENT FIRST Lot: 20 Block: D"
+    "legal_desc": "POLK TERRACE INSTALLMENT FIRST Lot: 20 Block: D",
+    "on_market_checked_at": "2026-12-26T05:22:56Z"
   },
   {
     "type": "APPT",
@@ -29700,7 +29702,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:22:59Z"
   },
   {
     "type": "APPT",
@@ -29738,7 +29741,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:23:04Z"
   },
   {
     "type": "APPT",
@@ -29776,7 +29780,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "BRIARWOOD ESTATES FOUR Lot: 78 Block: 9"
+    "legal_desc": "BRIARWOOD ESTATES FOUR Lot: 78 Block: 9",
+    "on_market_checked_at": "2026-12-26T05:23:08Z"
   },
   {
     "type": "APPT",
@@ -29814,7 +29819,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:23:12Z"
   },
   {
     "type": "APPT",
@@ -29852,7 +29858,10 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market": true,
+    "on_market_status": "PENDING",
+    "on_market_checked_at": "2026-12-26T05:23:16Z"
   },
   {
     "type": "APPT",
@@ -29890,7 +29899,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:23:26Z"
   },
   {
     "type": "APPT",
@@ -29928,7 +29938,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:23:30Z"
   },
   {
     "type": "APPT",
@@ -29966,7 +29977,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "Subdivision-  Town: GLENN HEIGHTS Name: MAPLEWOOD "
+    "legal_desc": "Subdivision-  Town: GLENN HEIGHTS Name: MAPLEWOOD ",
+    "on_market_checked_at": "2026-12-26T05:23:34Z"
   },
   {
     "type": "APPT",
@@ -30004,7 +30016,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "Subdivision-  Town: MESQUITE Name: SOLTERRA PHASE "
+    "legal_desc": "Subdivision-  Town: MESQUITE Name: SOLTERRA PHASE ",
+    "on_market_checked_at": "2026-12-26T05:23:38Z"
   },
   {
     "type": "APPT",
@@ -30042,7 +30055,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:23:49Z"
   },
   {
     "type": "APPT",
@@ -30081,7 +30095,10 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market": true,
+    "on_market_status": "FOR_SALE",
+    "on_market_checked_at": "2026-12-26T05:23:52Z"
   },
   {
     "type": "APPT",
@@ -30119,7 +30136,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:23:53Z"
   },
   {
     "type": "APPT",
@@ -30157,7 +30175,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "Subdivision-  Town: NO TOWN Name: HAMPTON MEADOWS "
+    "legal_desc": "Subdivision-  Town: NO TOWN Name: HAMPTON MEADOWS ",
+    "on_market_checked_at": "2026-12-26T05:23:57Z"
   },
   {
     "type": "APPT",
@@ -30195,7 +30214,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": "Subdivision-  Town: DALLAS Name: OAK PARK Lot: 5 B"
+    "legal_desc": "Subdivision-  Town: DALLAS Name: OAK PARK Lot: 5 B",
+    "on_market_checked_at": "2026-12-26T05:23:59Z"
   },
   {
     "type": "APPT",
@@ -30234,7 +30254,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:24:02Z"
   },
   {
     "type": "APPT",
@@ -30272,7 +30293,8 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:24:12Z"
   },
   {
     "type": "APPT",
@@ -30311,6 +30333,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 6,
-    "legal_desc": ""
+    "legal_desc": "",
+    "on_market_checked_at": "2026-12-26T05:24:22Z"
   }
 ]
