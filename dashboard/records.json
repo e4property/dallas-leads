@@ -8113,7 +8113,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-05T00:15:50Z"
+    "on_market_checked_at": "2026-12-28T04:50:17Z"
   },
   {
     "type": "NOF",
@@ -8155,7 +8155,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-05T00:15:53Z"
+    "on_market_checked_at": "2026-12-28T04:50:21Z"
   },
   {
     "type": "NOF",
@@ -8197,7 +8197,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-05T00:15:57Z"
+    "on_market_checked_at": "2026-12-28T04:50:24Z"
   },
   {
     "type": "NOF",
@@ -8239,7 +8239,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-05T00:16:00Z"
+    "on_market_checked_at": "2026-12-28T04:50:27Z"
   },
   {
     "type": "NOF",
@@ -8281,7 +8281,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-05T00:16:03Z"
+    "on_market_checked_at": "2026-12-28T04:50:30Z"
   },
   {
     "type": "NOF",
@@ -8323,7 +8323,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-05T00:16:06Z"
+    "on_market_checked_at": "2026-12-28T04:50:34Z"
   },
   {
     "type": "NOF",
@@ -8366,8 +8366,8 @@
     "dash_dispo": "new",
     "score": 9,
     "on_market": false,
-    "on_market_status": "OFF_MARKET",
-    "on_market_checked_at": "2026-12-05T00:16:09Z"
+    "on_market_status": "SOLD",
+    "on_market_checked_at": "2026-12-28T04:50:37Z"
   },
   {
     "type": "NOF",
@@ -8410,7 +8410,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-05T00:16:12Z"
+    "on_market_checked_at": "2026-12-28T04:50:40Z"
   },
   {
     "type": "NOF",
@@ -8452,7 +8452,7 @@
     "dash_has_phone": false,
     "dash_dispo": "new",
     "score": 9,
-    "on_market_checked_at": "2026-12-05T00:16:21Z"
+    "on_market_checked_at": "2026-12-28T04:50:52Z"
   },
   {
     "type": "NOF",
@@ -8497,7 +8497,7 @@
     "score": 9,
     "on_market": false,
     "on_market_status": "CONTINGENT",
-    "on_market_checked_at": "2026-12-05T00:16:25Z"
+    "on_market_checked_at": "2026-12-28T04:50:56Z"
   },
   {
     "type": "NOF",
